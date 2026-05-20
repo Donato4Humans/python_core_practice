@@ -1,0 +1,70 @@
+
+[LOG 2026-05-09 15:09:31] ACTION: deposit
+ ARGS: (BankAccount(owner=Bogdan, balance=1000), '450') 
+ KWARGS: {}
+[LOG 2026-05-09 18:53:29] ACTION: deposit
+ ARGS: (BankAccount(owner=Bogdan, balance=1000), '450') 
+ KWARGS: {}
+[LOG 2026-05-09 18:55:47] ACTION: withdraw
+ ARGS: (BankAccount(owner=Bogdan, balance=1450), '1500') 
+ KWARGS: {}
+[LOG 2026-05-09 18:56:18] ACTION: deposit
+ ARGS: (BankAccount(owner=Bogdan, balance=1450), '0') 
+ KWARGS: {}
+[LOG 2026-05-09 19:04:23] ACTION: deposit
+ ARGS: (BankAccount(owner=Bogdan, balance=1000), '450') 
+ KWARGS: {}
+[LOG 2026-05-09 19:04:51] ACTION: withdraw
+ ARGS: (BankAccount(owner=Bogdan, balance=1450), '250') 
+ KWARGS: {}
+[LOG 2026-05-09 19:07:35] ACTION: deposit
+ ARGS: (BankAccount(owner=Bogdan, balance=1000), '500') 
+ KWARGS: {}
+[LOG 2026-05-09 19:08:08] ACTION: withdraw
+ ARGS: (BankAccount(owner=Bogdan, balance=1500), '300') 
+ KWARGS: {}
+[LOG 2026-05-09 20:17:40] ACTION: deposit
+ ARGS: (BankAccount(owner=Bogdan, balance=1000), '500') 
+ KWARGS: {}
+[LOG 2026-05-09 20:17:50] ACTION: withdraw
+ ARGS: (BankAccount(owner=Bogdan, balance=1500), '300') 
+ KWARGS: {}
+[LOG 2026-05-09 20:28:50] ACTION: deposit
+ ARGS: (BankAccount(owner=Bohdan, balance=1000), '500') 
+ KWARGS: {}
+[LOG 2026-05-09 20:28:57] ACTION: withdraw
+ ARGS: (BankAccount(owner=Bohdan, balance=1500), '350') 
+ KWARGS: {}
+[LOG 2026-05-09 20:42:44] ACTION: deposit
+ ARGS: (BankAccount(owner=Bohdan, balance=1000$), '500') 
+ KWARGS: {}
+[LOG 2026-05-09 20:42:53] ACTION: withdraw
+ ARGS: (BankAccount(owner=Bohdan, balance=1500$), '300') 
+ KWARGS: {}
+[LOG 2026-05-09 20:45:37] ACTION: deposit
+ ARGS: (BankAccount(owner=Bohdan, balance=1000$), '500') 
+ KWARGS: {}
+[LOG 2026-05-09 20:45:43] ACTION: withdraw
+ ARGS: (BankAccount(owner=Bohdan, balance=1500$), '250') 
+ KWARGS: {}
+[LOG 2026-05-09 20:55:57] ACTION: deposit
+ ARGS: (BankAccount(owner=Bohdan, balance=1000$), '400') 
+ KWARGS: {}
+[LOG 2026-05-09 20:56:02] ACTION: withdraw
+ ARGS: (BankAccount(owner=Bohdan, balance=1400$), '200') 
+ KWARGS: {}
+[LOG 2026-05-09 20:57:59] ACTION: deposit
+ ARGS: (BankAccount(owner=Bohdan, balance=1000$), '340') 
+ KWARGS: {}
+[LOG: 2026-05-15 20:54:53] ACTION: DEPOSIT
+ ARGS: (BankAccount(owner=Bohdan, balance=1000$), '500') 
+ KWARGS: {}
+[LOG: 2026-05-15 20:55:02] ACTION: WITHDRAW
+ ARGS: (BankAccount(owner=Bohdan, balance=1500$), '250') 
+ KWARGS: {}
+[LOG: 2026-05-15 21:10:17] ACTION: DEPOSIT
+ ARGS: (BankAccount(owner=Bohdan, balance=1000$), '300') 
+ KWARGS: {}
+[LOG: 2026-05-15 21:10:23] ACTION: WITHDRAW
+ ARGS: (BankAccount(owner=Bohdan, balance=1300$), '234') 
+ KWARGS: {}

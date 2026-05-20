@@ -1,0 +1,26 @@
+[
+    {
+        "date": "2026-05-15 20:54:53",
+        "type": "DEPOSIT",
+        "amount": 500.0,
+        "note": "Deposit"
+    },
+    {
+        "date": "2026-05-15 20:55:02",
+        "type": "WITHDRAW",
+        "amount": 250.0,
+        "note": "Withdrawal"
+    },
+    {
+        "date": "2026-05-15 21:10:17",
+        "type": "DEPOSIT",
+        "amount": 300.0,
+        "note": "Deposit"
+    },
+    {
+        "date": "2026-05-15 21:10:23",
+        "type": "WITHDRAW",
+        "amount": 234.0,
+        "note": "Withdrawal"
+    }
+]

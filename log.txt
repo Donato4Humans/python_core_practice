@@ -1,0 +1,85 @@
+
+[LOG 2026-05-05 20:25:47] ACTION: show_room
+ ARGS: (<__main__.HauntedCastleGame object at 0x000001B532401FD0>,) 
+ KWARGS: {}
+[LOG 2026-05-05 20:27:21] ACTION: show_room
+ ARGS: (<__main__.HauntedCastleGame object at 0x000001FA8A2E1FD0>,) 
+ KWARGS: {}
+[LOG 2026-05-05 20:28:40] ACTION: show_room
+ ARGS: (<__main__.HauntedCastleGame object at 0x000001CD6E181FD0>,) 
+ KWARGS: {}
+[LOG 2026-05-05 20:29:15] ACTION: show_room
+ ARGS: (<__main__.HauntedCastleGame object at 0x000002A919021FD0>,) 
+ KWARGS: {}
+[LOG 2026-05-05 20:29:26] ACTION: process_command
+ ARGS: (<__main__.HauntedCastleGame object at 0x000002A919021FD0>, 'E') 
+ KWARGS: {}
+[LOG 2026-05-05 20:29:36] ACTION: show_room
+ ARGS: (<__main__.HauntedCastleGame object at 0x000001E64E671FD0>,) 
+ KWARGS: {}
+[LOG 2026-05-05 20:29:43] ACTION: process_command
+ ARGS: (<__main__.HauntedCastleGame object at 0x000001E64E671FD0>, 'S') 
+ KWARGS: {}
+[LOG 2026-05-05 20:29:43] ACTION: show_room
+ ARGS: (<__main__.HauntedCastleGame object at 0x000001E64E671FD0>,) 
+ KWARGS: {}
+[LOG 2026-05-05 20:29:56] ACTION: process_command
+ ARGS: (<__main__.HauntedCastleGame object at 0x000001E64E671FD0>, 'key') 
+ KWARGS: {}
+[LOG 2026-05-05 20:29:56] ACTION: show_room
+ ARGS: (<__main__.HauntedCastleGame object at 0x000001E64E671FD0>,) 
+ KWARGS: {}
+[LOG 2026-05-05 20:30:20] ACTION: process_command
+ ARGS: (<__main__.HauntedCastleGame object at 0x000001E64E671FD0>, 'E') 
+ KWARGS: {}
+[LOG 2026-05-05 20:30:20] ACTION: show_room
+ ARGS: (<__main__.HauntedCastleGame object at 0x000001E64E671FD0>,) 
+ KWARGS: {}
+[LOG 2026-05-05 20:30:27] ACTION: process_command
+ ARGS: (<__main__.HauntedCastleGame object at 0x000001E64E671FD0>, 'S') 
+ KWARGS: {}
+[LOG 2026-05-05 20:30:27] ACTION: show_room
+ ARGS: (<__main__.HauntedCastleGame object at 0x000001E64E671FD0>,) 
+ KWARGS: {}
+[LOG 2026-05-05 20:30:53] ACTION: process_command
+ ARGS: (<__main__.HauntedCastleGame object at 0x000001E64E671FD0>, 'Open') 
+ KWARGS: {}
+[LOG 2026-05-05 20:30:53] ACTION: show_room
+ ARGS: (<__main__.HauntedCastleGame object at 0x000001E64E671FD0>,) 
+ KWARGS: {}
+[LOG 2026-05-05 20:31:16] ACTION: process_command
+ ARGS: (<__main__.HauntedCastleGame object at 0x000001E64E671FD0>, 'W') 
+ KWARGS: {}
+[LOG 2026-05-05 20:31:16] ACTION: show_room
+ ARGS: (<__main__.HauntedCastleGame object at 0x000001E64E671FD0>,) 
+ KWARGS: {}
+[LOG 2026-05-05 20:31:21] ACTION: process_command
+ ARGS: (<__main__.HauntedCastleGame object at 0x000001E64E671FD0>, 'N') 
+ KWARGS: {}
+[LOG 2026-05-05 20:50:36] ACTION: show_room
+ ARGS: (<__main__.HauntedCastleGame object at 0x0000019BBBD61FD0>,) 
+ KWARGS: {}
+[LOG 2026-05-05 20:52:47] ACTION: process_command
+ ARGS: (<__main__.HauntedCastleGame object at 0x0000019BBBD61FD0>, 'S') 
+ KWARGS: {}
+[LOG 2026-05-05 20:52:47] ACTION: show_room
+ ARGS: (<__main__.HauntedCastleGame object at 0x0000019BBBD61FD0>,) 
+ KWARGS: {}
+[LOG 2026-05-05 20:52:58] ACTION: process_command
+ ARGS: (<__main__.HauntedCastleGame object at 0x0000019BBBD61FD0>, 'S') 
+ KWARGS: {}
+[LOG 2026-05-05 20:52:58] ACTION: show_room
+ ARGS: (<__main__.HauntedCastleGame object at 0x0000019BBBD61FD0>,) 
+ KWARGS: {}
+[LOG 2026-05-05 20:53:20] ACTION: process_command
+ ARGS: (<__main__.HauntedCastleGame object at 0x0000019BBBD61FD0>, 'E') 
+ KWARGS: {}
+[LOG 2026-05-05 20:53:20] ACTION: show_room
+ ARGS: (<__main__.HauntedCastleGame object at 0x0000019BBBD61FD0>,) 
+ KWARGS: {}
+[LOG 2026-05-05 20:53:33] ACTION: process_command
+ ARGS: (<__main__.HauntedCastleGame object at 0x0000019BBBD61FD0>, 'N') 
+ KWARGS: {}
+[LOG 2026-05-05 20:53:33] ACTION: show_room
+ ARGS: (<__main__.HauntedCastleGame object at 0x0000019BBBD61FD0>,) 
+ KWARGS: {}
